@@ -1,0 +1,590 @@
+{
+  "meta": {
+    "siteName": {
+      "ka": "BSC შპს | ERP, Exact, Microsoft Dynamics | თბილისი",
+      "en": "BSC LLC | ERP, Exact Software, Microsoft Dynamics | Tbilisi",
+      "ru": "BSC ООО | ERP, Exact, Microsoft Dynamics | Тбилиси"
+    },
+    "siteDescription": {
+      "ka": "BSC — ბიზნეს პროგრამული უზრუნველყოფის კონსულტაციები. ERP იმპლემენტაცია, Exact, Microsoft Dynamics 365, Microsoft 365.",
+      "en": "BSC — Business Software Consulting. ERP implementation, Exact Software, Microsoft Dynamics 365, Microsoft 365.",
+      "ru": "BSC — консалтинг в области бизнес-ПО. Внедрение ERP, Exact Software, Microsoft Dynamics 365, Microsoft 365."
+    }
+  },
+  "nav": {
+    "home": { "ka": "მთავარი", "en": "Home", "ru": "Главная" },
+    "services": { "ka": "სერვისები", "en": "Services", "ru": "Услуги" },
+    "solutions": { "ka": "გადაწყვეტები", "en": "Solutions", "ru": "Решения" },
+    "industries": { "ka": "ინდუსტრიები", "en": "Industries", "ru": "Отрасли" },
+    "contact": { "ka": "კონტაქტი", "en": "Contact", "ru": "Контакты" },
+    "admin": { "ka": "რედაქტორი", "en": "Editor", "ru": "Редактор" }
+  },
+  "hero": {
+    "badge": {
+      "ka": "2003 წლიდან საქართველოში",
+      "en": "Serving Georgia since 2003",
+      "ru": "На рынке Грузии с 2003 года"
+    },
+    "title": {
+      "ka": "BSC — ბიზნეს პროგრამული უზრუნველყოფის კონსულტაციები",
+      "en": "BSC — Business Software Consulting",
+      "ru": "BSC — консалтинг в области бизнес-ПО"
+    },
+    "subtitle": {
+      "ka": "ERP სისტემების ლიცენზირება, იმპლემენტაცია და მხარდაჭერა — Exact, Microsoft Dynamics 365 და ინტეგრირებული BSC გადაწყვეტები თქვენი ბიზნესისთვის.",
+      "en": "ERP licensing, implementation, and post-go-live care — Exact, Microsoft Dynamics 365, and integrated BSC solutions tailored to your operations.",
+      "ru": "Лицензирование, внедрение и сопровождение ERP — Exact, Microsoft Dynamics 365 и интегрированные решения BSC под ваши процессы."
+    },
+    "ctaPrimary": {
+      "ka": "დაგვიკავშირდით",
+      "en": "Contact us",
+      "ru": "Связаться с нами"
+    },
+    "ctaSecondary": {
+      "ka": "სერვისები",
+      "en": "Our services",
+      "ru": "Наши услуги"
+    }
+  },
+  "partners": {
+    "label": {
+      "ka": "ჩვენი პარტნიორები",
+      "en": "Trusted partners",
+      "ru": "Наши партнёры"
+    },
+    "items": [
+      {
+        "name": "Exact",
+        "tagline": {
+          "ka": "ოფიციალური რისელერი 2004 წლიდან",
+          "en": "Authorized reseller since 2004",
+          "ru": "Авторизованный реселлер с 2004"
+        }
+      },
+      {
+        "name": "Microsoft",
+        "tagline": {
+          "ka": "CSP არაპირდაპირი რისელერი",
+          "en": "CSP Indirect Reseller",
+          "ru": "Косвенный реселлер CSP"
+        }
+      },
+      {
+        "name": "Dynamics 365",
+        "tagline": {
+          "ka": "ERP + CRM პლატფორმა",
+          "en": "ERP + CRM platform",
+          "ru": "ERP + CRM платформа"
+        }
+      },
+      {
+        "name": "Microsoft 365",
+        "tagline": {
+          "ka": "პროდუქტიულობა და უსაფრთხოება",
+          "en": "Productivity & security",
+          "ru": "Продуктивность и безопасность"
+        }
+      }
+    ]
+  },
+  "about": {
+    "heading": {
+      "ka": "ვინ ვართ",
+      "en": "Who we are",
+      "ru": "Кто мы"
+    },
+    "label": {
+      "ka": "ჩვენ შესახებ",
+      "en": "About",
+      "ru": "О компании"
+    },
+    "paragraphs": [
+      {
+        "ka": "BSC შპს (Business Software Consulting) დაარსდა 2003 წელს. 2004 წლიდან ვართ Exact Software-ის ოფიციალური რისელერი საქართველოში. 2019 წლიდან — Microsoft CSP არაპირდაპირი რისელერი. დღეს BSC საქართველოში სხვადასხვა მართვის სისტემების იმპლემენტაციის ერთ-ერთი წამყვანი კომპანიაა.",
+        "en": "BSC LLC (Business Software Consulting) was established in 2003. Since 2004, it has been an Authorized Reseller of Exact Software in Georgia. Since 2019, it has been a Microsoft CSP Indirect Reseller in Georgia. Today, BSC is a leader in Georgia in implementing diverse management systems.",
+        "ru": "ООО BSC (Business Software Consulting) основана в 2003 году. С 2004 года — авторизованный реселлер Exact Software в Грузии. С 2019 года — косвенный реселлер Microsoft CSP в Грузии. Сегодня BSC — один из лидеров по внедрению систем управления в стране."
+      },
+      {
+        "ka": "2004 წლიდან განხორციელებულია 100-ზე მეტი პროექტი, მათ შორის ERP სისტემების იმპლემენტაცია. წარმატებას გამოცდილება და ჩვენი კონსულტანტებისა და მენეჯერების უნარები უზრუნველყოფს. ჩვენი მიზანია დავეხმაროთ კლიენტებს სხვადასხვა ამოცანების გადაჭრაში და პარტნიორებთან ერთად შევთავაზოთ თანამედროვე ტექნოლოგიებზე დაფუძნებული ბიზნეს გადაწყვეტები და კომპლექსური მომსახურება.",
+        "en": "Since 2004, BSC has implemented more than 100 projects including ERP system implementations. The company’s success is secured by the experience and skills of its consultants and managers. Our goal is to help clients solve various issues and, together with our partners, offer business solutions and complex services based on modern means, technologies, products, and service.",
+        "ru": "С 2004 года реализовано более 100 проектов, включая внедрение ERP. Успех обеспечивают опыт и компетенции консультантов и менеджеров. Наша цель — помогать клиентам решать задачи и вместе с партнёрами предлагать бизнес-решения и комплексное обслуживание на базе современных технологий и продуктов."
+      }
+    ],
+    "stats": [
+      {
+        "value": "100+",
+        "label": {
+          "ka": "პროექტი",
+          "en": "Projects delivered",
+          "ru": "Проектов"
+        }
+      },
+      {
+        "value": "20+",
+        "label": {
+          "ka": "წელი გამოცდილება",
+          "en": "Years of experience",
+          "ru": "Лет опыта"
+        }
+      },
+      {
+        "value": "2",
+        "label": {
+          "ka": "ძირითადი პარტნიორი",
+          "en": "Flagship partners",
+          "ru": "Ключевых партнёра"
+        }
+      }
+    ]
+  },
+  "offer": {
+    "heading": {
+      "ka": "რას გთავაზობთ",
+      "en": "What we offer",
+      "ru": "Что мы предлагаем"
+    },
+    "subheading": {
+      "ka": "ERP და IT ინფრასტრუქტურის სრული ციკლი — ლიცენზიიდან ინტეგრაციამდე.",
+      "en": "End-to-end ERP and IT infrastructure — from licensing to integration.",
+      "ru": "Полный цикл ERP и ИТ-инфраструктуры — от лицензий до интеграции."
+    },
+    "items": [
+      {
+        "title": {
+          "ka": "ERP სისტემის ლიცენზირება",
+          "en": "ERP system licensing",
+          "ru": "Лицензирование ERP"
+        },
+        "description": {
+          "ka": "შესაბამისი ლიცენზიების შერჩევა და მიწოდება თქვენი მოთხოვნების მიხედვით.",
+          "en": "Selecting and supplying the right licenses aligned with your requirements.",
+          "ru": "Подбор и поставка лицензий под ваши задачи."
+        }
+      },
+      {
+        "title": {
+          "ka": "ERP სისტემის იმპლემენტაცია",
+          "en": "ERP system implementation",
+          "ru": "Внедрение ERP"
+        },
+        "description": {
+          "ka": "ანალიზი, კონფიგურაცია, მონაცემების მიგრაცია და გაშვება.",
+          "en": "Analysis, configuration, data migration, and go-live support.",
+          "ru": "Анализ, настройка, миграция данных и запуск в эксплуатацию."
+        }
+      },
+      {
+        "title": {
+          "ka": "იმპლემენტაციის შემდგომი მოვლა",
+          "en": "Post-implementation maintenance",
+          "ru": "Сопровождение после внедрения"
+        },
+        "description": {
+          "ka": "განახლებები, მონიტორინგი და მომხმარებლის მხარდაჭერა.",
+          "en": "Updates, monitoring, and user support after go-live.",
+          "ru": "Обновления, мониторинг и поддержка пользователей."
+        }
+      },
+      {
+        "title": {
+          "ka": "ინტეგრაცია სხვა პროგრამებთან",
+          "en": "Integration with other software",
+          "ru": "Интеграция с другими системами"
+        },
+        "description": {
+          "ka": "ERP-ის დაკავშირება „ყველა მიმართულებით“ — შიდა და გარე სისტემებთან.",
+          "en": "ERP integration “from” and “to” other internal and external systems.",
+          "ru": "Интеграция ERP «из» и «в» другие внутренние и внешние системы."
+        }
+      },
+      {
+        "title": {
+          "ka": "BSC ინტეგრირებული გადაწყვეტები",
+          "en": "BSC integrated solutions",
+          "ru": "Интегрированные решения BSC"
+        },
+        "description": {
+          "ka": "ლოკალიზაცია და ინტეგრაცია ნებისმიერ პროგრამასთან — სტანდარტული ფუნქციონალის გაძლიერება.",
+          "en": "Localization and integration with any software — extending standard ERP functionality.",
+          "ru": "Локализация и интеграция с любыми системами — расширение стандартного функционала ERP."
+        }
+      },
+      {
+        "title": {
+          "ka": "IT ინფრასტრუქტურა",
+          "en": "IT infrastructure",
+          "ru": "ИТ-инфраструктура"
+        },
+        "description": {
+          "ka": "ინფრასტრუქტურის დანერგვა და მართვა საიმედოობისა და უსაფრთხოებისთვის.",
+          "en": "Implementation and management of infrastructure for reliability and security.",
+          "ru": "Внедрение и управление инфраструктурой для надёжности и безопасности."
+        }
+      }
+    ]
+  },
+  "process": {
+    "label": {
+      "ka": "სამუშაო პროცესი",
+      "en": "How we work",
+      "ru": "Как мы работаем"
+    },
+    "heading": {
+      "ka": "მკაფიო პროცესი — პროგნოზირებადი შედეგი",
+      "en": "A clear process, predictable outcomes",
+      "ru": "Понятный процесс — предсказуемый результат"
+    },
+    "subheading": {
+      "ka": "თითოეული პროექტი გადის ოთხ ძირითად ფაზას: აღმოჩენიდან გაშვებამდე და მის შემდგომ მხარდაჭერამდე.",
+      "en": "Every engagement moves through four focused phases — from discovery to go-live and beyond.",
+      "ru": "Каждый проект проходит четыре чёткие фазы — от анализа до запуска и последующей поддержки."
+    },
+    "steps": [
+      {
+        "title": {
+          "ka": "აღმოჩენა და ანალიზი",
+          "en": "Discover & analyze",
+          "ru": "Анализ и планирование"
+        },
+        "description": {
+          "ka": "ვეცნობით თქვენს ბიზნესს, პროცესებს და მიზნებს — ვადგენთ მოთხოვნებსა და სკოპს.",
+          "en": "We learn your business, map processes and goals, and define a clear scope and roadmap.",
+          "ru": "Изучаем бизнес, процессы и цели, фиксируем требования и дорожную карту."
+        }
+      },
+      {
+        "title": {
+          "ka": "დიზაინი და კონფიგურაცია",
+          "en": "Design & configure",
+          "ru": "Проектирование и настройка"
+        },
+        "description": {
+          "ka": "ვირჩევთ სწორ პლატფორმას, ვაკონფიგურებთ მოდულებს და ვქმნით ინტეგრაციებს.",
+          "en": "We select the right platform, configure modules, and build integrations that fit your stack.",
+          "ru": "Выбираем платформу, настраиваем модули и строим интеграции под ваш стек."
+        }
+      },
+      {
+        "title": {
+          "ka": "იმპლემენტაცია და გაშვება",
+          "en": "Implement & launch",
+          "ru": "Внедрение и запуск"
+        },
+        "description": {
+          "ka": "მონაცემთა მიგრაცია, ტესტირება, ტრენინგი და უსაფრთხო გაშვება — გუნდებისთვის მზად.",
+          "en": "Data migration, testing, team training, and a smooth, safe go-live for your people.",
+          "ru": "Миграция данных, тестирование, обучение команды и уверенный запуск."
+        }
+      },
+      {
+        "title": {
+          "ka": "მხარდაჭერა და განვითარება",
+          "en": "Support & evolve",
+          "ru": "Поддержка и развитие"
+        },
+        "description": {
+          "ka": "გაშვების შემდგომი მხარდაჭერა, ოპტიმიზაცია და ახალი მოდულების ფაზირებული დანერგვა.",
+          "en": "Post-launch support, continuous optimization, and phased rollout of new modules.",
+          "ru": "Сопровождение после запуска, оптимизация и поэтапное внедрение новых модулей."
+        }
+      }
+    ]
+  },
+  "solutions": {
+    "heading": {
+      "ka": "გადაწყვეტები",
+      "en": "Solutions",
+      "ru": "Решения"
+    },
+    "subheading": {
+      "ka": "Exact, Microsoft Dynamics 365 და BSC-ის სპეციალიზებული მოდულები.",
+      "en": "Exact, Microsoft Dynamics 365, and BSC’s specialized modules.",
+      "ru": "Exact, Microsoft Dynamics 365 и специализированные модули BSC."
+    },
+    "items": [
+      {
+        "title": {
+          "ka": "Exact Business Software",
+          "en": "Exact Business Software",
+          "ru": "Exact Business Software"
+        },
+        "description": {
+          "ka": "რიცხვები ნებისმიერი ბიზნესის საფუძველია. სწორი მონაცემები საშუალებას გაძლევთ მართოთ ხარჯები, გაზარდოთ ეფექტურობა და განვითარება. 675,000-ზე მეტი კომპანია იყენებს Exact-ს.",
+          "en": "Numbers are the key to any business. The right numbers let you manage costs, improve efficiency, and grow. More than 675,000 businesses and accountants already use Exact software to manage their numbers.",
+          "ru": "Цифры — основа любого бизнеса. Правильные данные помогают управлять затратами, повышать эффективность и расти. Более 675 000 компаний и бухгалтеров используют Exact."
+        }
+      },
+      {
+        "title": {
+          "ka": "Microsoft Dynamics 365",
+          "en": "Microsoft Dynamics 365",
+          "ru": "Microsoft Dynamics 365"
+        },
+        "description": {
+          "ka": "ინტეგრირებული ERP და CRM აპლიკაციების ნაკრები — გაყიდვები, სერვისი, ოპერაციები, ფინანსები, მარკეტინგი და პროექტები ერთ პლატფორმაზე.",
+          "en": "An integrated suite of ERP and CRM applications from Microsoft — sales, service, field service, operations, finance, marketing, and project service automation in one platform.",
+          "ru": "Интегрированный набор ERP и CRM-приложений Microsoft — продажи, сервис, операции, финансы, маркетинг и проекты на одной платформе."
+        }
+      },
+      {
+        "title": {
+          "ka": "BSC პროგრამული უზრუნველყოფა",
+          "en": "BSC software",
+          "ru": "Программное обеспечение BSC"
+        },
+        "description": {
+          "ka": "ლოკალიზაცია და ინტეგრაცია ნებისმიერ პროგრამასთან ზრდის სტანდარტული ERP ფუნქციონალს დაახლოებით 30–50%-ით. სპეციალიზებული მოდულები ზრდის ავტომატიზაციას.",
+          "en": "Localization and integration from/to any software improves standard ERP functionality by 30–50%. Specialized modules increase automation.",
+          "ru": "Локализация и интеграция с любыми системами улучшают стандартный функционал ERP на 30–50%. Специализированные модули повышают автоматизацию."
+        },
+        "bullets": [
+          {
+            "ka": "საწყობის მართვა",
+            "en": "Stock management software",
+            "ru": "Складской учёт"
+          },
+          {
+            "ka": "სახელფასო",
+            "en": "Payroll management software",
+            "ru": "Расчёт зарплаты"
+          },
+          {
+            "ka": "სამშენებლო პროექტები",
+            "en": "Construction management software",
+            "ru": "Строительные проекты"
+          },
+          {
+            "ka": "დავალებების მართვა",
+            "en": "Task management software",
+            "ru": "Управление задачами"
+          },
+          {
+            "ka": "POS — მარკეტი, კაფე, რესტორანი",
+            "en": "POS — market, cafeteria, restaurant",
+            "ru": "POS — магазин, кафе, ресторан"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ka": "Microsoft 365 Business",
+          "en": "Microsoft 365 Business",
+          "ru": "Microsoft 365 Business"
+        },
+        "description": {
+          "ka": "პროდუქტიულობის აპები, ელფოსტა, კალენდარი, ვიდეო შეხვედრები, ჩატი და საწარმოო დონის უსაფრთხოება — ერთი ადგილიდან.",
+          "en": "Productivity apps, email, scheduling, video meetings, chat, and enterprise-grade security — all in one place.",
+          "ru": "Приложения для продуктивности, почта, календарь, видеовстречи, чат и корпоративная безопасность — в одном месте."
+        }
+      }
+    ]
+  },
+  "whyUs": {
+    "label": {
+      "ka": "რატომ BSC",
+      "en": "Why BSC",
+      "ru": "Почему BSC"
+    },
+    "heading": {
+      "ka": "პარტნიორი, რომელიც გრძელვადიან შედეგზეა ორიენტირებული",
+      "en": "A partner focused on long-term outcomes",
+      "ru": "Партнёр, ориентированный на долгосрочный результат"
+    },
+    "subheading": {
+      "ka": "ვაერთიანებთ მსოფლიო კლასის პლატფორმებს და ლოკალურ გამოცდილებას — საქართველოს ბაზრისთვის მორგებული გადაწყვეტებისთვის.",
+      "en": "We combine world-class platforms with deep local expertise to deliver solutions tuned for the Georgian market.",
+      "ru": "Совмещаем мировые платформы с глубокой локальной экспертизой — решения, настроенные под рынок Грузии."
+    },
+    "items": [
+      {
+        "title": {
+          "ka": "20+ წლიანი გამოცდილება",
+          "en": "20+ years of experience",
+          "ru": "Опыт более 20 лет"
+        },
+        "description": {
+          "ka": "100-ზე მეტი დასრულებული პროექტი სხვადასხვა ინდუსტრიაში — ERP-დან IT ინფრასტრუქტურამდე.",
+          "en": "More than 100 completed projects across industries — from ERP to IT infrastructure.",
+          "ru": "Более 100 завершённых проектов в разных отраслях — от ERP до ИТ-инфраструктуры."
+        }
+      },
+      {
+        "title": {
+          "ka": "ოფიციალური პარტნიორობა",
+          "en": "Official partnerships",
+          "ru": "Официальные партнёрства"
+        },
+        "description": {
+          "ka": "Exact-ის ავტორიზებული რისელერი 2004 წლიდან და Microsoft CSP არაპირდაპირი რისელერი 2019 წლიდან.",
+          "en": "Authorized Exact reseller since 2004 and Microsoft CSP Indirect Reseller since 2019.",
+          "ru": "Авторизованный реселлер Exact с 2004 и косвенный реселлер Microsoft CSP с 2019."
+        }
+      },
+      {
+        "title": {
+          "ka": "ლოკალიზაცია საქართველოსთვის",
+          "en": "Built for Georgia",
+          "ru": "Локализовано для Грузии"
+        },
+        "description": {
+          "ka": "საქართველოს კანონმდებლობაზე მორგებული მოდულები, გადასახადები და ანგარიშგება — Exact-სა და Dynamics 365-ზე.",
+          "en": "Modules, tax logic, and reporting tailored to Georgian regulations — on both Exact and Dynamics 365.",
+          "ru": "Модули, налоги и отчётность под законодательство Грузии — на Exact и Dynamics 365."
+        }
+      },
+      {
+        "title": {
+          "ka": "გაშვებისშემდგომი მხარდაჭერა",
+          "en": "End-to-end support",
+          "ru": "Комплексная поддержка"
+        },
+        "description": {
+          "ka": "კონსულტანტების გუნდი გვერდით დაგიდგებათ ლიცენზიიდან პროდუქციაში გაშვებამდე და შემდგომ ოპტიმიზაციამდე.",
+          "en": "A senior team stays with you from licensing to go-live and ongoing optimization.",
+          "ru": "Команда сеньор-консультантов с вами от лицензий до запуска и дальнейшей оптимизации."
+        }
+      }
+    ]
+  },
+  "industries": {
+    "heading": {
+      "ka": "ინდუსტრიები და სერვისები",
+      "en": "Industries and services",
+      "ru": "Отрасли и услуги"
+    },
+    "subheading": {
+      "ka": "მწარმოებლობა და ფინანსური, საწყობისა და გაყიდვების მართვა — ერთ სივრცეში.",
+      "en": "Manufacturing, finance, warehouse, and sales — covered in one portfolio.",
+      "ru": "Производство, финансы, склад и продажи — в одном портфеле."
+    },
+    "items": [
+      {
+        "ka": "მწარმოებლობა",
+        "en": "Manufacturing",
+        "ru": "Производство"
+      },
+      {
+        "ka": "ფინანსური, გადასახადისა და თვითღირებული აღრიცხვა",
+        "en": "Financial, tax & cost accounting",
+        "ru": "Финансовый, налоговый и управленческий учёт"
+      },
+      {
+        "ka": "ბიუჯეტირება და ფულადი ნაკადი",
+        "en": "Budgeting & cash flow management",
+        "ru": "Бюджетирование и денежные потоки"
+      },
+      {
+        "ka": "ძირითადი საშუალებების მართვა",
+        "en": "Fixed assets management",
+        "ru": "Учёт основных средств"
+      },
+      {
+        "ka": "შესყიდვა და საწყობი",
+        "en": "Purchase & warehouse management",
+        "ru": "Закупки и склад"
+      },
+      {
+        "ka": "მწარმოებლობა და მოპოვება",
+        "en": "Manufacturing & mining management",
+        "ru": "Производство и добыча"
+      },
+      {
+        "ka": "გაყიდვები და დისტრიბუცია",
+        "en": "Sales & distribution management",
+        "ru": "Продажи и дистрибуция"
+      },
+      {
+        "ka": "პროექტები და სამშენებლო",
+        "en": "Projects & construction management",
+        "ru": "Проекты и строительство"
+      },
+      {
+        "ka": "CRM და HR",
+        "en": "CRM & HR management",
+        "ru": "CRM и HR"
+      }
+    ]
+  },
+  "contact": {
+    "heading": {
+      "ka": "კონტაქტი",
+      "en": "Contact us",
+      "ru": "Контакты"
+    },
+    "subheading": {
+      "ka": "მოგვწერეთ — პასუხს გავცემთ მოკლე ვადაში.",
+      "en": "Reach out — we’ll respond promptly.",
+      "ru": "Напишите нам — ответим в ближайшее время."
+    },
+    "email": "office@bsc.ge",
+    "phone": "+995 32 2 93 14 41",
+    "hours": {
+      "ka": "ორშ–პარ, 10:00–18:00",
+      "en": "Mon–Fri, 10:00–18:00",
+      "ru": "Пн–Пт, 10:00–18:00"
+    },
+    "address": {
+      "ka": "თბილისი, საქართველო",
+      "en": "Tbilisi, Georgia",
+      "ru": "Тбилиси, Грузия"
+    },
+    "formName": {
+      "ka": "სახელი",
+      "en": "Name",
+      "ru": "Имя"
+    },
+    "formEmail": {
+      "ka": "ელფოსტა",
+      "en": "Email",
+      "ru": "Email"
+    },
+    "formMessage": {
+      "ka": "შეტყობინება",
+      "en": "Message",
+      "ru": "Сообщение"
+    },
+    "formSubmit": {
+      "ka": "გაგზავნა",
+      "en": "Send message",
+      "ru": "Отправить"
+    }
+  },
+  "footer": {
+    "tagline": {
+      "ka": "ERP და ციფრული ტრანსფორმაცია საქართველოში",
+      "en": "ERP & digital transformation in Georgia",
+      "ru": "ERP и цифровая трансформация в Грузии"
+    },
+    "rights": {
+      "ka": "© BSC შპს. ყველა უფლება დაცულია.",
+      "en": "© BSC LLC. All rights reserved.",
+      "ru": "© ООО BSC. Все права защищены."
+    },
+    "exactAlt": {
+      "ka": "Exact",
+      "en": "Exact",
+      "ru": "Exact"
+    },
+    "microsoftAlt": {
+      "ka": "Microsoft",
+      "en": "Microsoft",
+      "ru": "Microsoft"
+    },
+    "linksLabel": {
+      "ka": "ნავიგაცია",
+      "en": "Navigation",
+      "ru": "Навигация"
+    },
+    "contactLabel": {
+      "ka": "კონტაქტი",
+      "en": "Contact",
+      "ru": "Контакты"
+    },
+    "socialLabel": {
+      "ka": "სოციალური",
+      "en": "Social",
+      "ru": "Соцсети"
+    }
+  },
+  "pageWidgets": []
+}

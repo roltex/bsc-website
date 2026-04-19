@@ -1,26 +1,123 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fafaf7;
+  --foreground: #0b1e3f;
+  --muted: #5c6578;
+  --accent: #f4a300;
+  --accent-soft: rgba(244, 163, 0, 0.15);
+  --card: #ffffff;
+  --border: rgba(11, 30, 63, 0.1);
+  --ring: rgba(244, 163, 0, 0.5);
+  --noise: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+}
+
+.dark {
+  --background: #060b14;
+  --foreground: #f4f6fb;
+  --muted: #9aa4b8;
+  --accent: #ffb32c;
+  --accent-soft: rgba(255, 179, 44, 0.12);
+  --card: #0f1729;
+  --border: rgba(244, 246, 251, 0.08);
+  --ring: rgba(255, 179, 44, 0.45);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --font-sans: var(--font-inter), var(--font-noto-geo), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
   }
 }
 
-body {
-  background: var(--background);
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.bg-noise {
+  background-image: var(--noise);
+}
+
+.text-gradient {
+  background: linear-gradient(
+    135deg,
+    var(--foreground) 0%,
+    #3d5a8a 45%,
+    var(--accent) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* TipTap / rich text */
+.tiptap {
+  min-height: inherit;
+}
+.tiptap p {
+  margin: 0.35em 0;
+}
+.tiptap h2,
+.tiptap h3 {
+  margin: 0.75em 0 0.35em;
+  font-weight: 700;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+.tiptap ul,
+.tiptap ol {
+  margin: 0.35em 0;
+  padding-left: 1.25em;
+}
+.tiptap blockquote {
+  margin: 0.5em 0;
+  border-left: 3px solid var(--accent);
+  padding-left: 0.75em;
+  font-style: italic;
+}
+
+.dark .text-gradient {
+  background: linear-gradient(
+    135deg,
+    #fff 0%,
+    #a8c4ff 40%,
+    var(--accent) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
